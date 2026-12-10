@@ -3,7 +3,7 @@
     <script src = "mapEditorScriptingExtension_s.lua"/>
 
 	<map src = "SAApocalypse.map"/>
-	<map src = "Events/Halloween.map"/>
+	<!--<map src = "Events/Halloween.map"/>-->
 
 	<script src = "Jewelry/client.lua" type="client" />
 	<file src = "Jewelry/1.dff" />
