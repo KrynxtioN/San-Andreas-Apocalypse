@@ -10,9 +10,9 @@ Detailed information can be found in the official wiki: https://github.com/Krynx
 |Metric|Count|
 |------|-----|
 |Lua Files|488|
-|Additional Files|1157|
-|Functions|3752|
-|Lines|95708|
-|Characters|3824864|
-|Comment Lines|1259|
-|Comment Characters|20844|
+|Additional Files|1,157|
+|Functions|3,752|
+|Lines|95,708|
+|Characters|3,824,864|
+|Comment Lines|1,259|
+|Comment Characters|20,844|
