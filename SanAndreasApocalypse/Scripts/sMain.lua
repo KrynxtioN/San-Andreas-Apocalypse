@@ -1,7 +1,7 @@
 setFPSLimit(65)
 setGameType("San Andreas Apocalypse - "..SanAndreasApocalypseVersion)
 
-handler = dbConnect("mysql","dbname=s2757_SanAndreasApocalypse;host=localhost","root","")
+handler = dbConnect("mysql","dbname=sanandreasapocalypse_db;host=localhost","root","")
 if(not(handler))then outputDebugString("[SAA] No database connection!") end
 
 local Crack_Palace_Wall=createObject(3059, 2522, -1272.93, 35.61)
