@@ -6,6 +6,9 @@ San Andreas Apocalypse is an extensive post-apocalyptic MMORPG built for Multi T
 
 Detailed information can be found in the official wiki: https://github.com/KrynxtioN/San-Andreas-Apocalypse/wiki
 
+## Installation
+Enter the database data in `s.Main.lua` and start the corresponding maps and resources.
+
 ## 📊 Project Statistics
 |Metric|Count|
 |------|-----|
